@@ -2,16 +2,15 @@ class Journal
 {
     private List<Entry> _entries = new List<Entry>();
 
-    public List<Entry> AddEntry(Entry entry) {
+    public void AddEntry(Entry entry) {
 
         _entries.Add(entry);
-        return _entries;
     }
 
     public void Display() {
 
         foreach (Entry entry in _entries) {
-            Console.WriteLine(entry);
+            entry.Display();
         }
     }
 

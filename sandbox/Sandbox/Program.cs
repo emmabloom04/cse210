@@ -3,23 +3,29 @@ class Program
 
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello Sandbox World!");
+        // Console.WriteLine("Hello Sandbox World!");
 
         // Employee employee = new Employee("Bob", 40, 23.77);
 
-        ConstructionWorker constructionWorker = new ConstructionWorker("Betty", 40, 35.88);
+        // ConstructionWorker constructionWorker = new ConstructionWorker("Betty", 40, 35.88);
 
-        Doctor doctor = new Doctor("Belinda", 240000.99);
+        // Doctor doctor = new Doctor("Belinda", 240000.99);
 
-        List<Employee> employees = new List<Employee>();
-        // employees.Add(employee);
-        employees.Add(constructionWorker);
-        employees.Add(doctor);
+        // List<Employee> employees = new List<Employee>();
+        // // employees.Add(employee);
+        // employees.Add(constructionWorker);
+        // employees.Add(doctor);
 
-        foreach (Employee e in employees) {
+        // Person person1 = new Person();
+        // Console.WriteLine(person1.PersonInformation());
 
-            Console.WriteLine(e.ToString());
-        }
+        Person person2 = new Person("Bob", "Smith", 45, 100);
+        Console.WriteLine(person2.PersonInformation());
+
+        // foreach (Employee e in employees) {
+
+        //     Console.WriteLine(e.ToString());
+        // }
 
     }
 }

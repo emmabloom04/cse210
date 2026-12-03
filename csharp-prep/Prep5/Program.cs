@@ -30,6 +30,7 @@ class Program
     static void DisplayResult(string userName, int favoriteNumber)
     {
         int square = SquareNumber(favoriteNumber);
+        int currentYear = DateTime.Now.Year;
         Console.WriteLine($"{userName}, the square of your number is {square}.");
     }
 

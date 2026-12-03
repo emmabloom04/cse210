@@ -3,7 +3,14 @@ class Person {
     private string _lastName;
     private int _age;
     private int _weight;
-
+    // default constructor
+    // public Person()
+    // {
+    //     _firstName = "";
+    //     _lastName = "";
+    //     _age = 0;
+    //     _weight = 0;
+    // }
     public Person(string firstName, string lastName, int age, int weight) {
         _firstName = firstName;
         _lastName = lastName;

@@ -5,6 +5,15 @@ class Scripture {
     List<string> _words = new List<string>();
     string _reference;
     List<int> _numbers = new List<int>();
+    List<Word> _words2 = new List<Word>();
+
+    public void GetRandomWord()
+    {
+        Random randomGenerator = new Random();
+        int indexToHide = randomGenerator.Next(_words2.Count);
+        _words2[indexToHide].Hide();
+        
+    }
 
     public Scripture(string book, int chapter, int verse, string text) {
         _reference = $"{book} {chapter}:{verse}";
@@ -68,8 +77,8 @@ class Scripture {
 
         for (int i = 0; i < numberOfWords; i++) {
                 Random randomGenerator = new Random();
+                Word wordChanger = new Word();
                 int index = randomGenerator.Next(_numbers.Count);
-                    Word wordChanger = new Word();
                     int wordToRemove = _numbers[index];
                     _words[wordToRemove] = wordChanger.HideWord(_words[wordToRemove]);
                     _numbers.Remove(_numbers[index]);
